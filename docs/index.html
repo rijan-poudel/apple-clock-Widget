@@ -230,7 +230,7 @@
     .term-bar span:nth-child(3) { background: var(--m-second); }
     .term-row { display: flex; align-items: center; gap: 10px; padding: 14px 16px; }
     .term-row .prompt { color: var(--accent); font-family: var(--mono); font-weight: 700; flex: none; }
-    .term-row code { white-space: nowrap; overflow-x: auto; flex: 1; font-size: 13.5px; }
+    .term-row code { min-width: 0; overflow-wrap: anywhere; flex: 1; font-size: 13.5px; }
     .copy {
       flex: none;
       background: rgba(255, 255, 255, .07);
